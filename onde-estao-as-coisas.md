@@ -8,3 +8,4 @@
 - **Planilha Google Sheets (base/CRM):** etapa 3, ainda não criada; ponto de integração preparado no `index.html` (`PLANILHA_ENDPOINT` vazio).
 - **Instagram da cliente:** @daniguerreiro.mentoria
 - **Status no espaço Projetos:** projeto id 2, em execução; etapa 1 só marcar como feita quando a prévia estiver no ar e verificada.
+- **Ajuste 30/12/2026:** beach tennis/quadra/esporte removidos do site (só lazer dela), valores só via consulta, abertura com 3D elegante em camadas; foto profissional do Instagram ainda pendente (busca em andamento), foto atual como lugar reservado.
